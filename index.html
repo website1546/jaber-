@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>جابر ويلاني | قاهر قلوب الفتيات الحسناوات و العذارى</title>
+
+<style>
+*{
+  box-sizing:border-box;
+}
+body{
+  margin:0;
+  padding:0;
+  font-family:"Tahoma",sans-serif;
+  background:radial-gradient(circle at top,#ffe6f5 0%,#ffe8d2 40%,#f6f7ff 100%);
+  color:#333;
+}
+
+/* خلفية قلوب عائمة خفيفة */
+.hearts-bg{
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:-1;
+  opacity:0.18;
+}
+.heart{
+  position:absolute;
+  color:#ff4d88;
+  font-size:40px;
+  animation:float 14s linear infinite;
+}
+.heart:nth-child(2){left:10%;animation-delay:2s;}
+.heart:nth-child(3){left:30%;animation-delay:5s;}
+.heart:nth-child(4){left:60%;animation-delay:1s;}
+.heart:nth-child(5){left:80%;animation-delay:7s;}
+
+@keyframes float{
+  0%{top:110%;}
+  100%{top:-20%;}
+}
+
+/* الهيكل الرئيسي */
+.container{
+  max-width:950px;
+  margin:25px auto 40px;
+  background:#ffffff;
+  border-radius:22px;
+  box-shadow:0 15px 45px rgba(255,0,128,0.35);
+  border:4px solid #ff7aa2;
+  padding:25px 20px 35px;
+  position:relative;
+  overflow:hidden;
+}
+.container:before{
+  content:"";
+  position:absolute;
+  inset:-40px;
+  border-radius:40px;
+  background:conic-gradient(from 0deg,#ff7aa2,#ffc371,#ff9a9e,#ff7aa2);
+  opacity:0.15;
+  z-index:-1;
+}
+
+/* العنوان */
+.title-wrap{
+  text-align:center;
+  margin-bottom:18px;
+}
+.title-main{
+  font-size:32px;
+  color:#c2004a;
+  letter-spacing:1px;
+}
+.title-sub{
+  font-size:18px;
+  color:#ff007a;
+  margin-top:5px;
+}
+.ribbon{
+  display:inline-block;
+  margin-top:8px;
+  padding:6px 18px;
+  border-radius:999px;
+  background:linear-gradient(135deg,#ff7aa2,#ffb6c1);
+  color:#fff;
+  font-size:13px;
+  box-shadow:0 0 15px rgba(255,0,128,0.6);
+}
+
+/* البانر العلوي */
+.hero{
+  display:flex;
+  flex-wrap:wrap;
+  gap:20px;
+  margin:25px 0 20px;
+  align-items:center;
+}
+.hero-img{
+  flex:1 1 260px;
+  text-align:center;
+}
+.hero-img-inner{
+  display:inline-block;
+  padding:6px;
+  border-radius:22px;
+  background:linear-gradient(135deg,#ff7aa2,#ffe373);
+  box-shadow:0 0 25px rgba(255,0,128,0.6);
+}
+.hero-img img{
+  max-width:260px;
+  width:100%;
+  display:block;
+  border-radius:18px;
+}
+.hero-text{
+  flex:1 1 260px;
+  background:#fff8fb;
+  border-radius:18px;
+  border:2px dashed #ff7aa2;
+  padding:15px 18px;
+  font-size:14px;
+  line-height:1.8;
+}
+.hero-text b{
+  color:#c2004a;
+}
+.badges{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-top:10px;
+}
+.badge{
+  background:#fff0f6;
+  border-radius:999px;
+  padding:5px 11px;
+  font-size:11px;
+  border:1px solid #ff7aa2;
+  color:#c2004a;
+}
+
+/* عنوان قسم */
+.section-title{
+  margin:23px 0 8px;
+  font-size:20px;
+  color:#c2004a;
+  position:relative;
+}
+.section-title:before{
+  content:"";
+  position:absolute;
+  right:0;
+  bottom:-4px;
+  width:90px;
+  height:3px;
+  background:linear-gradient(90deg,#ff7aa2,#ffc371);
+  border-radius:999px;
+}
+
+/* قائمة نصية */
+.list{
+  background:#fff9fc;
+  border-radius:15px;
+  border:1px solid #ffd4e8;
+  padding:12px 15px;
+  font-size:14px;
+  line-height:1.9;
+}
+.list b{
+  color:#c2004a;
+}
+
+/* كروت الإعلانات الوهمية */
+.fake-ads{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:12px;
+  margin-top:8px;
+}
+.fake-ad{
+  background:#fff3f7;
+  border-radius:15px;
+  border:1px dashed #ff7aa2;
+  padding:11px 13px;
+  font-size:13px;
+  position:relative;
+  overflow:hidden;
+}
+.fake-ad:before{
+  content:"★";
+  position:absolute;
+  left:-8px;
+  top:-8px;
+  font-size:32px;
+  color:rgba(255,122,162,0.25);
+}
+.fake-ad-tag{
+  position:absolute;
+  top:5px;
+  left:10px;
+  background:#ff7aa2;
+  color:#fff;
+  font-size:11px;
+  padding:2px 8px;
+  border-radius:999px;
+}
+.fake-ad b{
+  color:#c2004a;
+}
+
+/* أزرار تفاعلية */
+.buttons{
+  text-align:center;
+  margin:25px 0 8px;
+}
+.btn{
+  display:inline-block;
+  margin:6px 4px;
+  padding:9px 16px;
+  background:linear-gradient(135deg,#ff7aa2,#ffb6c1);
+  color:#fff;
+  border-radius:999px;
+  font-size:13px;
+  border:none;
+  cursor:pointer;
+  box-shadow:0 0 15px rgba(255,0,128,0.55);
+  transition:transform 0.18s ease, box-shadow 0.18s ease;
+}
+.btn:hover{
+  transform:translateY(-2px) scale(1.04);
+  box-shadow:0 0 20px rgba(255,0,128,0.85);
+}
+
+/* آراء */
+.testimonials{
+  background:#fffdf6;
+  border-radius:15px;
+  border:1px solid #ffe1a8;
+  padding:12px 15px;
+  font-size:13px;
+  line-height:1.8;
+}
+.testimonials b{
+  color:#c26b00;
+}
+
+/* فوتر */
+.footer{
+  text-align:center;
+  margin-top:18px;
+  font-size:11px;
+  color:#777;
+}
+.footer span{
+  color:#c2004a;
+  font-weight:bold;
+}
+
+/* تنبيهات صغيرة */
+.alert-bar{
+  margin:10px auto 0;
+  text-align:center;
+  font-size:11px;
+  color:#c2004a;
+}
+
+/* استجابة */
+@media(max-width:650px){
+  .title-main{font-size:26px;}
+}
+</style>
+</head>
+<body>
+
+<!-- خلفية قلوب -->
+<div class="hearts-bg">
+  <div class="heart">❤</div>
+  <div class="heart">❤</div>
+  <div class="heart">❤</div>
+  <div class="heart">❤</div>
+  <div class="heart">❤</div>
+</div>
+
+<div class="container">
+
+  <div class="title-wrap">
+    <div class="title-main">جابر ويلاني</div>
+    <div class="title-sub">قاهر قلوب الفتيات الحسناوات و العذارى</div>
+    <div class="ribbon">الدخول للموقع على مسؤوليتك العاطفية فقط 💘</div>
+  </div>
+
+  <div class="hero">
+    <div class="hero-img">
+      <div class="hero-img-inner">
+        <!-- تم ضبط اسم الصورة كما طلبت -->
+        <img src="FB_IMG_1768140436522.jpg" alt="جابر ويلاني">
+      </div>
+      <div class="alert-bar">إذا لم تبتسمي خلال 3 ثوانٍ من رؤية هذه الصورة، راجعي دقات قلبك.</div>
+    </div>
+
+    <div class="hero-text">
+      <b>من هو جابر؟</b><br>
+      شاب بسيط بالملابس، معقّد بالتأثير. يقف أمام الشباك للحظة،
+      فتبدأ ثلاث قصص حب وثلاث حالات واتساب وغروب كامل يتناقش عنه.
+      لا يحتاج إلى فلتر، الحياة نفسها ترفع الإضاءة عندما يمرّ.
+      <div class="badges">
+        <div class="badge">مصنَّف رقم 1 في قهر القلوب الهادئة</div>
+        <div class="badge">%99 نسبة خطر على البنات الخجولات</div>
+        <div class="badge">ممنوع النظر المتواصل لأكثر من 10 ثوانٍ</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-title">بطاقة مواصفات جابر الرسمية</div>
+  <div class="list">
+    <b>الطول:</b> كافٍ لالتقاط كل الواي فاي والعبرات في الجو.<br>
+    <b>الابتسامة:</b> نصفها براءة، نصفها مصيبة، والنصف الثالث سرّ لا يُقال.<br>
+    <b>الهوايات:</b> طيّ اليدين، الوقوف باسترخاء، وترك التفاصيل للبنات اللواتي يبالغن في التحليل.<br>
+    <b>نقطة الضعف:</b> لا توجد بيانات كافية؛ كل من حاولت جمعها وقعت في الحب قبل أن تنهي الدراسة الميدانية.<br>
+  </div>
+
+  <div class="section-title">خدمات جابر العاطفية (نسخة تجريبية)</div>
+  <div class="fake-ads">
+    <div class="fake-ad">
+      <div class="fake-ad-tag">عرض خاص</div>
+      <b>نظرة صدفة في الشارع</b><br>
+      تظنينها صدفة، بينما القدر يصفق من الخلف. الآثار الجانبية:
+      إعادة كتابة كل خططك المستقبلية في 0.3 ثانية.
+    </div>
+
+    <div class="fake-ad">
+      <div class="fake-ad-tag">خطر مرتفع</div>
+      <b>السلام العابر</b><br>
+      “سلام، شبيك؟” بصوت هادئ. بعدها أسبوع كامل وأنتِ تراجعين كل كلمة
+      قلتيها منذ الابتدائي لتفهمي ماذا كان يقصد.
+    </div>
+
+    <div class="fake-ad">
+      <div class="fake-ad-tag">محدود</div>
+      <b>باقة “seen فقط”</b><br>
+      يقرأ رسالتك، يختفي، يترك قلبك يكتب رواية من 400 صفحة عن تلك الـ seen الصامتة.
+    </div>
+
+    <div class="fake-ad">
+      <div class="fake-ad-tag">قريبًا</div>
+      <b>صدفة منظمة في الكافيه</b><br>
+      ظهور مفاجئ في المقهى المفضل عندك، مع إضاءة مثالية وستوري جاهزة للنشر،
+      وكأن الكون نفسه يعمل كـ مصوّر خاص لجابر.
+    </div>
+  </div>
+
+  <div class="section-title">تحذيرات قبل التحديق المطوّل</div>
+  <div class="list">
+    • هذا الموقع قد يسبب خفقانًا زائدًا، ابتسامة غبية مفاجئة، ورغبة في سماع موسيقى رومانسية بلا سبب واضح.<br>
+    • لا يُنصح بزيارة الصفحة أثناء التركيز في الدراسة أو العمل؛ نسبة الشرود قد تصل إلى 300٪.<br>
+    • في حال وقوعك في حب من طرف واحد، الرجاء التواصل مع صديقتك المقربة وليس فريق الدعم الفني.<br>
+    • إدارة الموقع غير مسؤولة عن أي “سكرينشوت” يتم إرساله في مجموعات الواتساب لمناقشة وضع جابر العاطفي الحالي.<br>
+  </div>
+
+  <div class="section-title">آراء بنات مجهولات الهوية</div>
+  <div class="testimonials">
+    <b>طالبة فلسفة:</b> “حاولت أفهم ليه جابر وسيم، انتهيت بسؤال: ما معنى الجمال أصلًا؟”.<br><br>
+    <b>مدمنة مسلسلات تركية:</b> “من يوم شفت الصورة، البطل في المسلسل صار عادي جدًا”.<br><br>
+    <b>إحدى العذارى الحسناوات:</b> “دخلت الموقع أضحك، خرجت وأنا أبحث عن لقب ويلاني في فيسبوك”.<br><br>
+    <b>بنت مجهولة:</b> “ما عرفتهش شخصيًا… بس حابة أشتكي أنه موجود على الإنترنت بلا تحذير عمري”.<br>
+  </div>
+
+  <div class="section-title">تفاعل سريع مع جابر</div>
+  <div class="buttons">
+    <button class="btn" onclick="alert('تم تسجيل إعجابك سرًّا في سجل قلوب جابر 💘')">
+      إعجاب سرّي
+    </button>
+    <button class="btn" onclick="alert('تم إرسال تنبيه إلى قلبك: الرجاء الهدوء، إنه مجرد إنسان (ربما).')">
+      خفقان زائد
+    </button>
+    <button class="btn" onclick="alert('عذرًا، جدول جابر ممتلئ بقهر قلوب أخرى حاليًا 😂')">
+      طلب موعد
+    </button>
+    <button class="btn" onclick="alert('تمت إضافة جابر إلى قائمة أحلامك الرسمية. لا مسؤولية قانونية علينا.')">
+      أضفه إلى الأحلام
+    </button>
+  </div>
+
+  <div class="footer">
+    هذا الموقع للفكاهة فقط، وأي تشابه مع قصتك العاطفية فهو مقصود تمامًا.<br>
+    صُنع خصيصًا لـ <span>جابر ويلاني</span> قاهر قلوب الفتيات الحسناوات و العذارى.
+  </div>
+
+</div>
+
+</body>
+</html>
